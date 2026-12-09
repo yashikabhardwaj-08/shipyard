@@ -21,6 +21,9 @@ export default function ProductCard({ product }: ProductCardProps) {
           alt={product.name}
           width={200}
           height={200}
+          sizes="(max-width: 640px) 250px, 200px"
+          priority={product.id === "wave-runner"}
+
         />
 
         <h2>{product.name}</h2>
