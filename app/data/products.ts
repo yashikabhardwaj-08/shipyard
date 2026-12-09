@@ -14,7 +14,7 @@ export const products: Product[] = [
     price: 299,
     description: "Comfortable running shoes.",
     category: "Shoes",
-    image: "https://picsum.photos/300?1",
+    image: "/products/wave-runner.jpg",
   },
   {
     id: "mountain-boot",
@@ -22,7 +22,7 @@ export const products: Product[] = [
     price: 499,
     description: "Strong hiking boots.",
     category: "Boots",
-    image: "https://picsum.photos/300?2",
+    image: "/products/mountain-boot.jpg",
   },
   {
     id: "urban-sneaker",
@@ -30,7 +30,7 @@ export const products: Product[] = [
     price: 199,
     description: "Casual sneakers.",
     category: "Sneakers",
-    image: "https://picsum.photos/300?3",
+    image: "/products/urban-sneaker.jpg",
   },
   {
     id: "classic-sandal",
@@ -38,7 +38,7 @@ export const products: Product[] = [
     price: 149,
     description: "Lightweight sandals.",
     category: "Sandals",
-    image: "https://picsum.photos/300?4",
+    image: "/products/classic-sandal.jpg",
   },
   {
     id: "sport-slipper",
@@ -46,7 +46,7 @@ export const products: Product[] = [
     price: 99,
     description: "Everyday slippers.",
     category: "Slippers",
-    image: "https://picsum.photos/300?5",
+    image: "/products/sport-slipper.jpg",
   },
   {
     id: "office-formal",
@@ -54,7 +54,7 @@ export const products: Product[] = [
     price: 399,
     description: "Formal office shoes.",
     category: "Formal",
-    image: "https://picsum.photos/300?6",
+    image: "/products/office-formal.jpg",
   },
 ];
 

@@ -1,5 +1,11 @@
 import ProductCard from "./components/ProductCard";
 import { products } from "./data/products";
+import type { Metadata } from "next";
+
+export const metadata: Metadata = {
+  title: "ShipYard | Shoe Store",
+  description: "Explore stylish shoes, sneakers, boots and sandals at ShipYard.",
+};
 
 export default function Home() {
   return (
@@ -13,7 +19,7 @@ export default function Home() {
           gap: "20px",
         }}
       >
-        {products.map((product: any) => (
+        {products.map((product) => (
           <ProductCard
             key={product.id}
             product={product}
@@ -22,5 +28,5 @@ export default function Home() {
       </div>
     </main>
   );
-} 
+}
 
