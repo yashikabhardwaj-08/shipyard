@@ -13,7 +13,7 @@ export default function Home() {
           gap: "20px",
         }}
       >
-        {products.map((product: any) => (
+        {products.map((product) => (
           <ProductCard
             key={product.id}
             product={product}
@@ -22,5 +22,5 @@ export default function Home() {
       </div>
     </main>
   );
-} 
+}
 
